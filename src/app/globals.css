@@ -32,4 +32,10 @@ body {
 
 @theme{
   --color-primary: #244D3F;
+  --color-secondary: #64748B;
+  --color-background: #F8FAFC;
+}
+
+.btn-primary{
+  @apply text-white  bg-primary py-3 px-4 rounded-sm hover:opacity-90 font-medium flex gap-4 justify-center items-center cursor-pointer duration-300
 }
