@@ -8,7 +8,7 @@ import { ImStatsDots } from 'react-icons/im'
 
 const Header = () => {
     return (
-        <header className='py-4 bg-white shadow shadow-gray-100'>
+        <header className='py-4 bg-white shadow shadow-gray-100 sticky top-0'>
             <nav className="container">
                 <div className="flex justify-between items-center">
                     <Link href={'/'}>
