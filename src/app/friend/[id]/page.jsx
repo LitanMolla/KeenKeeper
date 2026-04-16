@@ -1,17 +1,19 @@
 'use client'
 
 import { useParams } from "next/navigation"
-import { useEffect, useState } from "react"
+import { useContext, useEffect, useState } from "react"
 import Image from "next/image"
 import { IoNotificationsSharp } from "react-icons/io5"
 import { FiArchive, FiPhoneCall } from "react-icons/fi"
 import { RiDeleteBin6Line } from "react-icons/ri"
 import { LuMessageSquareMore } from "react-icons/lu"
 import toast from "react-hot-toast"
+import { ContextAPI } from "@/provider/ContextAPI"
 
 const page = () => {
     const { id } = useParams()
     const [myFriend, setMyFriend] = useState({})
+    const { timelineData, setTimelineData } = useContext(ContextAPI)?.data || {}
     useEffect(() => {
         fetch('/friends.json').then(res => res.json()).then(data => {
             const friend = data.find(friend => friend.id == id)
@@ -21,8 +23,38 @@ const page = () => {
 
     const { name, next_due_date, status, goal, bio, tags, days_since_contact, email, picture } = myFriend || {}
 
-    const callFun = ()=>{
+    const callFun = () => {
         toast.success(`Call with ${name}!`)
+        const item = {
+            id: "1",
+            type: "call",
+            title: "Call",
+            person: name,
+            datetime: new Date()
+        };
+        setTimelineData([item, ...timelineData])
+    }
+    const textFun = () => {
+        toast.success(`Text with ${name}!`)
+        const item = {
+            id: "1",
+            type: "text",
+            title: "Text",
+            person: name,
+            datetime: new Date()
+        };
+        setTimelineData([item, ...timelineData])
+    }
+    const videoFun = () => {
+        toast.success(`Video with ${name}!`)
+        const item = {
+            id: "1",
+            type: "video",
+            title: "Video",
+            person: name,
+            datetime: new Date()
+        };
+        setTimelineData([item, ...timelineData])
     }
     return (
         <div className="my-10 md:my-20">
@@ -88,15 +120,15 @@ const page = () => {
                             </div>
                             <div className="grid grid-cols-3 gap-4 mt-4">
                                 <button onClick={callFun} className="rounded-lg p-4 bg-background border border-gray-200 text-center cursor-pointer duration-300 hover:bg-gray-200">
-                                    <FiPhoneCall className="mx-auto mb-2 text-2xl"/>
+                                    <FiPhoneCall className="mx-auto mb-2 text-2xl" />
                                     <p>Call</p>
                                 </button>
-                                <button className="rounded-lg p-4 bg-background border border-gray-200 text-center cursor-pointer duration-300 hover:bg-gray-200">
-                                    <LuMessageSquareMore className="mx-auto mb-2 text-2xl"/>
+                                <button onClick={textFun} className="rounded-lg p-4 bg-background border border-gray-200 text-center cursor-pointer duration-300 hover:bg-gray-200">
+                                    <LuMessageSquareMore className="mx-auto mb-2 text-2xl" />
                                     <p>Text</p>
                                 </button>
-                                <button className="rounded-lg p-4 bg-background border border-gray-200 text-center cursor-pointer duration-300 hover:bg-gray-200">
-                                    <FiPhoneCall className="mx-auto mb-2 text-2xl"/>
+                                <button onClick={videoFun} className="rounded-lg p-4 bg-background border border-gray-200 text-center cursor-pointer duration-300 hover:bg-gray-200">
+                                    <FiPhoneCall className="mx-auto mb-2 text-2xl" />
                                     <p>Video</p>
                                 </button>
                             </div>
