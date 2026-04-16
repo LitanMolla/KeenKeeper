@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Jenkins",
+    "picture": "https://i.pravatar.cc/150?u=sarahj",
+    "email": "sarah.jenkins@example.com",
+    "days_since_contact": 15,
+    "status": "overdue",
+    "tags": [
+      "college",
+      "close friend"
+    ],
+    "bio": "Met in university. We usually grab coffee and talk about books.",
+    "goal": 14,
+    "next_due_date": "2026-04-13"
+  },
+  {
+    "id": 2,
+    "name": "David Chen",
+    "picture": "https://i.pravatar.cc/150?u=davidc",
+    "email": "d.chen@example.com",
+    "days_since_contact": 28,
+    "status": "almost due",
+    "tags": [
+      "work",
+      "mentor"
+    ],
+    "bio": "Former senior developer at my first job. Gives great career advice.",
+    "goal": 30,
+    "next_due_date": "2026-04-16"
+  },
+  {
+    "id": 3,
+    "name": "Anika Rahman",
+    "picture": "https://i.pravatar.cc/150?u=anikar",
+    "email": "anika.r@example.com",
+    "days_since_contact": 5,
+    "status": "on-track",
+    "tags": [
+      "childhood",
+      "hometown"
+    ],
+    "bio": "Grew up in the same neighborhood. We catch up on family news.",
+    "goal": 21,
+    "next_due_date": "2026-04-30"
+  },
+  {
+    "id": 4,
+    "name": "Marcus Johnson",
+    "picture": "https://i.pravatar.cc/150?u=marcusj",
+    "email": "mjohnson88@example.com",
+    "days_since_contact": 45,
+    "status": "overdue",
+    "tags": [
+      "gym",
+      "casual"
+    ],
+    "bio": "Workout buddy. Haven't seen him since I switched gym schedules.",
+    "goal": 14,
+    "next_due_date": "2026-03-14"
+  },
+  {
+    "id": 5,
+    "name": "Elena Rodriguez",
+    "picture": "https://i.pravatar.cc/150?u=elenar",
+    "email": "elena.rod@example.com",
+    "days_since_contact": 2,
+    "status": "on-track",
+    "tags": [
+      "book club",
+      "close friend"
+    ],
+    "bio": "Co-hosts our monthly sci-fi book club. Always has great recommendations.",
+    "goal": 14,
+    "next_due_date": "2026-04-26"
+  },
+  {
+    "id": 6,
+    "name": "Tom Baker",
+    "picture": "https://i.pravatar.cc/150?u=tomb",
+    "email": "tbaker.design@example.com",
+    "days_since_contact": 88,
+    "status": "overdue",
+    "tags": [
+      "freelance",
+      "networking"
+    ],
+    "bio": "UI/UX designer I collaborate with occasionally. Need to check in on his new agency.",
+    "goal": 60,
+    "next_due_date": "2026-03-16"
+  },
+  {
+    "id": 7,
+    "name": "Jessica Kim",
+    "picture": "https://i.pravatar.cc/150?u=jessicak",
+    "email": "jessica.kim.92@example.com",
+    "days_since_contact": 6,
+    "status": "almost due",
+    "tags": [
+      "college",
+      "roommate"
+    ],
+    "bio": "Shared an apartment for two years. Now living in Canada.",
+    "goal": 7,
+    "next_due_date": "2026-04-15"
+  },
+  {
+    "id": 8,
+    "name": "Omar Faruq",
+    "picture": "https://i.pravatar.cc/150?u=omarf",
+    "email": "omar.tech@example.com",
+    "days_since_contact": 12,
+    "status": "on-track",
+    "tags": [
+      "tech community",
+      "developer"
+    ],
+    "bio": "Met at a React meetup. We usually bounce coding ideas off each other.",
+    "goal": 30,
+    "next_due_date": "2026-05-02"
+  },
+  {
+    "id": 9,
+    "name": "Rachel Green",
+    "picture": "https://i.pravatar.cc/150?u=rachelg",
+    "email": "r.green.fashion@example.com",
+    "days_since_contact": 13,
+    "status": "almost due",
+    "tags": [
+      "high school",
+      "close friend"
+    ],
+    "bio": "Always brings the best energy. Planning a road trip together soon.",
+    "goal": 14,
+    "next_due_date": "2026-04-15"
+  },
+  {
+    "id": 10,
+    "name": "Liam Smith",
+    "picture": "https://i.pravatar.cc/150?u=liams",
+    "email": "smith.liam@example.com",
+    "days_since_contact": 3,
+    "status": "on-track",
+    "tags": [
+      "gaming",
+      "online friend"
+    ],
+    "bio": "Play Valorant together every weekend. Funniest guy in the lobby.",
+    "goal": 7,
+    "next_due_date": "2026-04-18"
+  }
+]
