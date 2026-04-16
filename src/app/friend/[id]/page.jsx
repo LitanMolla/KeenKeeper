@@ -13,7 +13,7 @@ import { ContextAPI } from "@/provider/ContextAPI"
 const page = () => {
     const { id } = useParams()
     const [myFriend, setMyFriend] = useState({})
-    const { timelineData, setTimelineData } = useContext(ContextAPI)?.data || {}
+    const { timelineData, setTimelineData } = useContext(ContextAPI)?.data || []
     useEffect(() => {
         fetch('/friends.json').then(res => res.json()).then(data => {
             const friend = data.find(friend => friend.id == id)
@@ -26,7 +26,7 @@ const page = () => {
     const callFun = () => {
         toast.success(`Call with ${name}!`)
         const item = {
-            id: "1",
+            id: timelineData.length + 1,
             type: "call",
             title: "Call",
             person: name,
@@ -37,7 +37,7 @@ const page = () => {
     const textFun = () => {
         toast.success(`Text with ${name}!`)
         const item = {
-            id: "1",
+            id: timelineData.length + 1,
             type: "text",
             title: "Text",
             person: name,
@@ -48,7 +48,7 @@ const page = () => {
     const videoFun = () => {
         toast.success(`Video with ${name}!`)
         const item = {
-            id: "1",
+            id: timelineData.length + 1,
             type: "video",
             title: "Video",
             person: name,
